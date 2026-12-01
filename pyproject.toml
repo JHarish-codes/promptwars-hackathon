@@ -1,0 +1,27 @@
+[project]
+name = "meetpu-ai"
+version = "0.3.0"
+description = "MEETPU AI: Agentic AI-powered disaster assessment, georeferencing, and emergency response platform"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+src = ["backend"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S"]
+ignore = [
+    "S101",  # Allow assert in tests
+    "B008",  # FastAPI Depends() in default arguments
+]
+
+[tool.ruff.lint.per-file-ignores]
+"backend/tests/**/*.py" = ["S101", "S105", "S106"]
+"backend/app/core/config.py" = ["S105"]
+"backend/app/schemas/auth.py" = ["S105"]
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+pythonpath = ["backend"]
+addopts = "-ra -q"

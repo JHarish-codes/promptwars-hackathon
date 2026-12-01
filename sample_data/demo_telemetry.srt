@@ -1,0 +1,504 @@
+1
+00:00:00,000 --> 00:00:00,100
+FrameCnt: 0, DiffTime: 100ms 2026-12-01T09:30:00Z
+[latitude: 13.0068000] [longitude: 80.2570000] [rel_alt: 84.00 abs_alt: 88.00] [yaw: 24.00] [pitch: -3.40] [roll: 0.00] [gimbal_yaw: 24.00] [gimbal_pitch: -52.00] [gimbal_roll: 0.00]
+
+2
+00:00:00,100 --> 00:00:00,200
+FrameCnt: 2, DiffTime: 100ms 2026-12-01T09:30:00.100000Z
+[latitude: 13.0068038] [longitude: 80.2570018] [rel_alt: 84.11 abs_alt: 88.11] [yaw: 24.10] [pitch: -3.40] [roll: 0.08] [gimbal_yaw: 24.10] [gimbal_pitch: -51.97] [gimbal_roll: 0.00]
+
+3
+00:00:00,200 --> 00:00:00,300
+FrameCnt: 3, DiffTime: 100ms 2026-12-01T09:30:00.200000Z
+[latitude: 13.0068076] [longitude: 80.2570035] [rel_alt: 84.22 abs_alt: 88.22] [yaw: 24.20] [pitch: -3.40] [roll: 0.17] [gimbal_yaw: 24.20] [gimbal_pitch: -51.94] [gimbal_roll: 0.00]
+
+4
+00:00:00,300 --> 00:00:00,400
+FrameCnt: 5, DiffTime: 100ms 2026-12-01T09:30:00.300000Z
+[latitude: 13.0068113] [longitude: 80.2570053] [rel_alt: 84.32 abs_alt: 88.32] [yaw: 24.30] [pitch: -3.41] [roll: 0.25] [gimbal_yaw: 24.30] [gimbal_pitch: -51.91] [gimbal_roll: 0.00]
+
+5
+00:00:00,400 --> 00:00:00,500
+FrameCnt: 6, DiffTime: 100ms 2026-12-01T09:30:00.400000Z
+[latitude: 13.0068151] [longitude: 80.2570070] [rel_alt: 84.43 abs_alt: 88.43] [yaw: 24.40] [pitch: -3.41] [roll: 0.33] [gimbal_yaw: 24.40] [gimbal_pitch: -51.88] [gimbal_roll: 0.00]
+
+6
+00:00:00,500 --> 00:00:00,600
+FrameCnt: 8, DiffTime: 100ms 2026-12-01T09:30:00.500000Z
+[latitude: 13.0068189] [longitude: 80.2570088] [rel_alt: 84.53 abs_alt: 88.53] [yaw: 24.50] [pitch: -3.42] [roll: 0.41] [gimbal_yaw: 24.50] [gimbal_pitch: -51.85] [gimbal_roll: 0.00]
+
+7
+00:00:00,600 --> 00:00:00,700
+FrameCnt: 9, DiffTime: 100ms 2026-12-01T09:30:00.600000Z
+[latitude: 13.0068227] [longitude: 80.2570105] [rel_alt: 84.63 abs_alt: 88.63] [yaw: 24.59] [pitch: -3.43] [roll: 0.49] [gimbal_yaw: 24.59] [gimbal_pitch: -51.82] [gimbal_roll: 0.00]
+
+8
+00:00:00,700 --> 00:00:00,800
+FrameCnt: 11, DiffTime: 100ms 2026-12-01T09:30:00.700000Z
+[latitude: 13.0068265] [longitude: 80.2570123] [rel_alt: 84.73 abs_alt: 88.73] [yaw: 24.69] [pitch: -3.44] [roll: 0.56] [gimbal_yaw: 24.69] [gimbal_pitch: -51.79] [gimbal_roll: 0.00]
+
+9
+00:00:00,800 --> 00:00:00,900
+FrameCnt: 12, DiffTime: 100ms 2026-12-01T09:30:00.800000Z
+[latitude: 13.0068302] [longitude: 80.2570140] [rel_alt: 84.83 abs_alt: 88.83] [yaw: 24.79] [pitch: -3.45] [roll: 0.64] [gimbal_yaw: 24.79] [gimbal_pitch: -51.76] [gimbal_roll: 0.00]
+
+10
+00:00:00,900 --> 00:00:01,000
+FrameCnt: 14, DiffTime: 100ms 2026-12-01T09:30:00.900000Z
+[latitude: 13.0068340] [longitude: 80.2570158] [rel_alt: 84.93 abs_alt: 88.93] [yaw: 24.88] [pitch: -3.46] [roll: 0.71] [gimbal_yaw: 24.88] [gimbal_pitch: -51.73] [gimbal_roll: 0.00]
+
+11
+00:00:01,000 --> 00:00:01,100
+FrameCnt: 15, DiffTime: 100ms 2026-12-01T09:30:01Z
+[latitude: 13.0068378] [longitude: 80.2570175] [rel_alt: 85.02 abs_alt: 89.02] [yaw: 24.97] [pitch: -3.47] [roll: 0.77] [gimbal_yaw: 24.97] [gimbal_pitch: -51.70] [gimbal_roll: 0.00]
+
+12
+00:00:01,100 --> 00:00:01,200
+FrameCnt: 16, DiffTime: 100ms 2026-12-01T09:30:01.100000Z
+[latitude: 13.0068416] [longitude: 80.2570193] [rel_alt: 85.10 abs_alt: 89.10] [yaw: 25.06] [pitch: -3.49] [roll: 0.84] [gimbal_yaw: 25.06] [gimbal_pitch: -51.68] [gimbal_roll: 0.00]
+
+13
+00:00:01,200 --> 00:00:01,300
+FrameCnt: 18, DiffTime: 100ms 2026-12-01T09:30:01.200000Z
+[latitude: 13.0068454] [longitude: 80.2570210] [rel_alt: 85.19 abs_alt: 89.19] [yaw: 25.15] [pitch: -3.50] [roll: 0.89] [gimbal_yaw: 25.15] [gimbal_pitch: -51.65] [gimbal_roll: 0.00]
+
+14
+00:00:01,300 --> 00:00:01,400
+FrameCnt: 20, DiffTime: 100ms 2026-12-01T09:30:01.300000Z
+[latitude: 13.0068491] [longitude: 80.2570228] [rel_alt: 85.27 abs_alt: 89.27] [yaw: 25.24] [pitch: -3.52] [roll: 0.95] [gimbal_yaw: 25.24] [gimbal_pitch: -51.62] [gimbal_roll: 0.00]
+
+15
+00:00:01,400 --> 00:00:01,500
+FrameCnt: 21, DiffTime: 100ms 2026-12-01T09:30:01.400000Z
+[latitude: 13.0068529] [longitude: 80.2570245] [rel_alt: 85.34 abs_alt: 89.34] [yaw: 25.33] [pitch: -3.54] [roll: 1.00] [gimbal_yaw: 25.33] [gimbal_pitch: -51.59] [gimbal_roll: 0.00]
+
+16
+00:00:01,500 --> 00:00:01,600
+FrameCnt: 22, DiffTime: 100ms 2026-12-01T09:30:01.500000Z
+[latitude: 13.0068567] [longitude: 80.2570263] [rel_alt: 85.41 abs_alt: 89.41] [yaw: 25.41] [pitch: -3.56] [roll: 1.04] [gimbal_yaw: 25.41] [gimbal_pitch: -51.57] [gimbal_roll: 0.00]
+
+17
+00:00:01,600 --> 00:00:01,700
+FrameCnt: 24, DiffTime: 100ms 2026-12-01T09:30:01.600000Z
+[latitude: 13.0068605] [longitude: 80.2570280] [rel_alt: 85.47 abs_alt: 89.47] [yaw: 25.49] [pitch: -3.58] [roll: 1.08] [gimbal_yaw: 25.49] [gimbal_pitch: -51.54] [gimbal_roll: 0.00]
+
+18
+00:00:01,700 --> 00:00:01,800
+FrameCnt: 26, DiffTime: 100ms 2026-12-01T09:30:01.700000Z
+[latitude: 13.0068642] [longitude: 80.2570298] [rel_alt: 85.53 abs_alt: 89.53] [yaw: 25.57] [pitch: -3.60] [roll: 1.11] [gimbal_yaw: 25.57] [gimbal_pitch: -51.51] [gimbal_roll: 0.00]
+
+19
+00:00:01,800 --> 00:00:01,900
+FrameCnt: 27, DiffTime: 100ms 2026-12-01T09:30:01.800000Z
+[latitude: 13.0068680] [longitude: 80.2570315] [rel_alt: 85.59 abs_alt: 89.59] [yaw: 25.65] [pitch: -3.63] [roll: 1.14] [gimbal_yaw: 25.65] [gimbal_pitch: -51.49] [gimbal_roll: 0.00]
+
+20
+00:00:01,900 --> 00:00:02,000
+FrameCnt: 29, DiffTime: 100ms 2026-12-01T09:30:01.900000Z
+[latitude: 13.0068718] [longitude: 80.2570333] [rel_alt: 85.64 abs_alt: 89.64] [yaw: 25.72] [pitch: -3.65] [roll: 1.17] [gimbal_yaw: 25.72] [gimbal_pitch: -51.46] [gimbal_roll: 0.00]
+
+21
+00:00:02,000 --> 00:00:02,100
+FrameCnt: 30, DiffTime: 100ms 2026-12-01T09:30:02Z
+[latitude: 13.0068756] [longitude: 80.2570350] [rel_alt: 85.68 abs_alt: 89.68] [yaw: 25.79] [pitch: -3.68] [roll: 1.18] [gimbal_yaw: 25.79] [gimbal_pitch: -51.44] [gimbal_roll: 0.00]
+
+22
+00:00:02,100 --> 00:00:02,200
+FrameCnt: 32, DiffTime: 100ms 2026-12-01T09:30:02.100000Z
+[latitude: 13.0068794] [longitude: 80.2570368] [rel_alt: 85.71 abs_alt: 89.71] [yaw: 25.86] [pitch: -3.70] [roll: 1.19] [gimbal_yaw: 25.86] [gimbal_pitch: -51.41] [gimbal_roll: 0.00]
+
+23
+00:00:02,200 --> 00:00:02,300
+FrameCnt: 33, DiffTime: 100ms 2026-12-01T09:30:02.200000Z
+[latitude: 13.0068831] [longitude: 80.2570385] [rel_alt: 85.74 abs_alt: 89.74] [yaw: 25.93] [pitch: -3.73] [roll: 1.20] [gimbal_yaw: 25.93] [gimbal_pitch: -51.39] [gimbal_roll: 0.00]
+
+24
+00:00:02,300 --> 00:00:02,400
+FrameCnt: 35, DiffTime: 100ms 2026-12-01T09:30:02.300000Z
+[latitude: 13.0068869] [longitude: 80.2570403] [rel_alt: 85.77 abs_alt: 89.77] [yaw: 25.99] [pitch: -3.75] [roll: 1.20] [gimbal_yaw: 25.99] [gimbal_pitch: -51.36] [gimbal_roll: 0.00]
+
+25
+00:00:02,400 --> 00:00:02,500
+FrameCnt: 36, DiffTime: 100ms 2026-12-01T09:30:02.400000Z
+[latitude: 13.0068907] [longitude: 80.2570420] [rel_alt: 85.78 abs_alt: 89.78] [yaw: 26.05] [pitch: -3.78] [roll: 1.19] [gimbal_yaw: 26.05] [gimbal_pitch: -51.34] [gimbal_roll: 0.00]
+
+26
+00:00:02,500 --> 00:00:02,600
+FrameCnt: 38, DiffTime: 100ms 2026-12-01T09:30:02.500000Z
+[latitude: 13.0068945] [longitude: 80.2570438] [rel_alt: 85.80 abs_alt: 89.80] [yaw: 26.10] [pitch: -3.81] [roll: 1.18] [gimbal_yaw: 26.10] [gimbal_pitch: -51.32] [gimbal_roll: 0.00]
+
+27
+00:00:02,600 --> 00:00:02,700
+FrameCnt: 39, DiffTime: 100ms 2026-12-01T09:30:02.600000Z
+[latitude: 13.0068983] [longitude: 80.2570455] [rel_alt: 85.80 abs_alt: 89.80] [yaw: 26.16] [pitch: -3.84] [roll: 1.16] [gimbal_yaw: 26.16] [gimbal_pitch: -51.30] [gimbal_roll: 0.00]
+
+28
+00:00:02,700 --> 00:00:02,800
+FrameCnt: 40, DiffTime: 100ms 2026-12-01T09:30:02.700000Z
+[latitude: 13.0069020] [longitude: 80.2570473] [rel_alt: 85.80 abs_alt: 89.80] [yaw: 26.20] [pitch: -3.87] [roll: 1.14] [gimbal_yaw: 26.20] [gimbal_pitch: -51.28] [gimbal_roll: 0.00]
+
+29
+00:00:02,800 --> 00:00:02,900
+FrameCnt: 42, DiffTime: 100ms 2026-12-01T09:30:02.800000Z
+[latitude: 13.0069058] [longitude: 80.2570490] [rel_alt: 85.79 abs_alt: 89.79] [yaw: 26.25] [pitch: -3.90] [roll: 1.11] [gimbal_yaw: 26.25] [gimbal_pitch: -51.26] [gimbal_roll: 0.00]
+
+30
+00:00:02,900 --> 00:00:03,000
+FrameCnt: 44, DiffTime: 100ms 2026-12-01T09:30:02.900000Z
+[latitude: 13.0069096] [longitude: 80.2570508] [rel_alt: 85.77 abs_alt: 89.77] [yaw: 26.29] [pitch: -3.93] [roll: 1.08] [gimbal_yaw: 26.29] [gimbal_pitch: -51.24] [gimbal_roll: 0.00]
+
+31
+00:00:03,000 --> 00:00:03,100
+FrameCnt: 45, DiffTime: 100ms 2026-12-01T09:30:03Z
+[latitude: 13.0069134] [longitude: 80.2570526] [rel_alt: 85.75 abs_alt: 89.75] [yaw: 26.33] [pitch: -3.96] [roll: 1.04] [gimbal_yaw: 26.33] [gimbal_pitch: -51.22] [gimbal_roll: 0.00]
+
+32
+00:00:03,100 --> 00:00:03,200
+FrameCnt: 46, DiffTime: 100ms 2026-12-01T09:30:03.100000Z
+[latitude: 13.0069172] [longitude: 80.2570543] [rel_alt: 85.73 abs_alt: 89.73] [yaw: 26.36] [pitch: -3.99] [roll: 0.99] [gimbal_yaw: 26.36] [gimbal_pitch: -51.20] [gimbal_roll: 0.00]
+
+33
+00:00:03,200 --> 00:00:03,300
+FrameCnt: 48, DiffTime: 100ms 2026-12-01T09:30:03.200000Z
+[latitude: 13.0069209] [longitude: 80.2570561] [rel_alt: 85.69 abs_alt: 89.69] [yaw: 26.40] [pitch: -4.02] [roll: 0.94] [gimbal_yaw: 26.40] [gimbal_pitch: -51.18] [gimbal_roll: 0.00]
+
+34
+00:00:03,300 --> 00:00:03,400
+FrameCnt: 50, DiffTime: 100ms 2026-12-01T09:30:03.300000Z
+[latitude: 13.0069247] [longitude: 80.2570578] [rel_alt: 85.65 abs_alt: 89.65] [yaw: 26.42] [pitch: -4.05] [roll: 0.89] [gimbal_yaw: 26.42] [gimbal_pitch: -51.16] [gimbal_roll: 0.00]
+
+35
+00:00:03,400 --> 00:00:03,500
+FrameCnt: 51, DiffTime: 100ms 2026-12-01T09:30:03.400000Z
+[latitude: 13.0069285] [longitude: 80.2570596] [rel_alt: 85.61 abs_alt: 89.61] [yaw: 26.44] [pitch: -4.08] [roll: 0.83] [gimbal_yaw: 26.44] [gimbal_pitch: -51.15] [gimbal_roll: 0.00]
+
+36
+00:00:03,500 --> 00:00:03,600
+FrameCnt: 52, DiffTime: 100ms 2026-12-01T09:30:03.500000Z
+[latitude: 13.0069323] [longitude: 80.2570613] [rel_alt: 85.55 abs_alt: 89.55] [yaw: 26.46] [pitch: -4.11] [roll: 0.77] [gimbal_yaw: 26.46] [gimbal_pitch: -51.13] [gimbal_roll: 0.00]
+
+37
+00:00:03,600 --> 00:00:03,700
+FrameCnt: 54, DiffTime: 100ms 2026-12-01T09:30:03.600000Z
+[latitude: 13.0069361] [longitude: 80.2570631] [rel_alt: 85.50 abs_alt: 89.50] [yaw: 26.48] [pitch: -4.14] [roll: 0.70] [gimbal_yaw: 26.48] [gimbal_pitch: -51.12] [gimbal_roll: 0.00]
+
+38
+00:00:03,700 --> 00:00:03,800
+FrameCnt: 56, DiffTime: 100ms 2026-12-01T09:30:03.700000Z
+[latitude: 13.0069398] [longitude: 80.2570648] [rel_alt: 85.43 abs_alt: 89.43] [yaw: 26.49] [pitch: -4.17] [roll: 0.63] [gimbal_yaw: 26.49] [gimbal_pitch: -51.10] [gimbal_roll: 0.00]
+
+39
+00:00:03,800 --> 00:00:03,900
+FrameCnt: 57, DiffTime: 100ms 2026-12-01T09:30:03.800000Z
+[latitude: 13.0069436] [longitude: 80.2570666] [rel_alt: 85.37 abs_alt: 89.37] [yaw: 26.50] [pitch: -4.19] [roll: 0.56] [gimbal_yaw: 26.50] [gimbal_pitch: -51.09] [gimbal_roll: 0.00]
+
+40
+00:00:03,900 --> 00:00:04,000
+FrameCnt: 59, DiffTime: 100ms 2026-12-01T09:30:03.900000Z
+[latitude: 13.0069474] [longitude: 80.2570683] [rel_alt: 85.29 abs_alt: 89.29] [yaw: 26.50] [pitch: -4.22] [roll: 0.48] [gimbal_yaw: 26.50] [gimbal_pitch: -51.08] [gimbal_roll: 0.00]
+
+41
+00:00:04,000 --> 00:00:04,100
+FrameCnt: 60, DiffTime: 100ms 2026-12-01T09:30:04Z
+[latitude: 13.0069512] [longitude: 80.2570701] [rel_alt: 85.22 abs_alt: 89.22] [yaw: 26.50] [pitch: -4.25] [roll: 0.40] [gimbal_yaw: 26.50] [gimbal_pitch: -51.07] [gimbal_roll: 0.00]
+
+42
+00:00:04,100 --> 00:00:04,200
+FrameCnt: 62, DiffTime: 100ms 2026-12-01T09:30:04.100000Z
+[latitude: 13.0069550] [longitude: 80.2570718] [rel_alt: 85.13 abs_alt: 89.13] [yaw: 26.49] [pitch: -4.28] [roll: 0.32] [gimbal_yaw: 26.49] [gimbal_pitch: -51.06] [gimbal_roll: 0.00]
+
+43
+00:00:04,200 --> 00:00:04,300
+FrameCnt: 63, DiffTime: 100ms 2026-12-01T09:30:04.200000Z
+[latitude: 13.0069587] [longitude: 80.2570736] [rel_alt: 85.05 abs_alt: 89.05] [yaw: 26.49] [pitch: -4.30] [roll: 0.24] [gimbal_yaw: 26.49] [gimbal_pitch: -51.05] [gimbal_roll: 0.00]
+
+44
+00:00:04,300 --> 00:00:04,400
+FrameCnt: 64, DiffTime: 100ms 2026-12-01T09:30:04.300000Z
+[latitude: 13.0069625] [longitude: 80.2570753] [rel_alt: 84.96 abs_alt: 88.96] [yaw: 26.47] [pitch: -4.33] [roll: 0.16] [gimbal_yaw: 26.47] [gimbal_pitch: -51.04] [gimbal_roll: 0.00]
+
+45
+00:00:04,400 --> 00:00:04,500
+FrameCnt: 66, DiffTime: 100ms 2026-12-01T09:30:04.400000Z
+[latitude: 13.0069663] [longitude: 80.2570771] [rel_alt: 84.87 abs_alt: 88.87] [yaw: 26.46] [pitch: -4.35] [roll: 0.07] [gimbal_yaw: 26.46] [gimbal_pitch: -51.03] [gimbal_roll: 0.00]
+
+46
+00:00:04,500 --> 00:00:04,600
+FrameCnt: 68, DiffTime: 100ms 2026-12-01T09:30:04.500000Z
+[latitude: 13.0069701] [longitude: 80.2570788] [rel_alt: 84.77 abs_alt: 88.77] [yaw: 26.43] [pitch: -4.38] [roll: -0.01] [gimbal_yaw: 26.43] [gimbal_pitch: -51.02] [gimbal_roll: 0.00]
+
+47
+00:00:04,600 --> 00:00:04,700
+FrameCnt: 69, DiffTime: 100ms 2026-12-01T09:30:04.600000Z
+[latitude: 13.0069738] [longitude: 80.2570806] [rel_alt: 84.67 abs_alt: 88.67] [yaw: 26.41] [pitch: -4.40] [roll: -0.09] [gimbal_yaw: 26.41] [gimbal_pitch: -51.02] [gimbal_roll: 0.00]
+
+48
+00:00:04,700 --> 00:00:04,800
+FrameCnt: 70, DiffTime: 100ms 2026-12-01T09:30:04.700000Z
+[latitude: 13.0069776] [longitude: 80.2570823] [rel_alt: 84.57 abs_alt: 88.57] [yaw: 26.38] [pitch: -4.42] [roll: -0.18] [gimbal_yaw: 26.38] [gimbal_pitch: -51.01] [gimbal_roll: 0.00]
+
+49
+00:00:04,800 --> 00:00:04,900
+FrameCnt: 72, DiffTime: 100ms 2026-12-01T09:30:04.800000Z
+[latitude: 13.0069814] [longitude: 80.2570841] [rel_alt: 84.47 abs_alt: 88.47] [yaw: 26.35] [pitch: -4.44] [roll: -0.26] [gimbal_yaw: 26.35] [gimbal_pitch: -51.01] [gimbal_roll: 0.00]
+
+50
+00:00:04,900 --> 00:00:05,000
+FrameCnt: 74, DiffTime: 100ms 2026-12-01T09:30:04.900000Z
+[latitude: 13.0069852] [longitude: 80.2570858] [rel_alt: 84.36 abs_alt: 88.36] [yaw: 26.31] [pitch: -4.46] [roll: -0.34] [gimbal_yaw: 26.31] [gimbal_pitch: -51.01] [gimbal_roll: 0.00]
+
+51
+00:00:05,000 --> 00:00:05,100
+FrameCnt: 75, DiffTime: 100ms 2026-12-01T09:30:05Z
+[latitude: 13.0069890] [longitude: 80.2570876] [rel_alt: 84.25 abs_alt: 88.25] [yaw: 26.27] [pitch: -4.48] [roll: -0.42] [gimbal_yaw: 26.27] [gimbal_pitch: -51.00] [gimbal_roll: 0.00]
+
+52
+00:00:05,100 --> 00:00:05,200
+FrameCnt: 77, DiffTime: 100ms 2026-12-01T09:30:05.100000Z
+[latitude: 13.0069927] [longitude: 80.2570893] [rel_alt: 84.15 abs_alt: 88.15] [yaw: 26.23] [pitch: -4.50] [roll: -0.50] [gimbal_yaw: 26.23] [gimbal_pitch: -51.00] [gimbal_roll: 0.00]
+
+53
+00:00:05,200 --> 00:00:05,300
+FrameCnt: 78, DiffTime: 100ms 2026-12-01T09:30:05.200000Z
+[latitude: 13.0069965] [longitude: 80.2570911] [rel_alt: 84.04 abs_alt: 88.04] [yaw: 26.18] [pitch: -4.51] [roll: -0.57] [gimbal_yaw: 26.18] [gimbal_pitch: -51.00] [gimbal_roll: 0.00]
+
+54
+00:00:05,300 --> 00:00:05,400
+FrameCnt: 80, DiffTime: 100ms 2026-12-01T09:30:05.300000Z
+[latitude: 13.0070003] [longitude: 80.2570928] [rel_alt: 83.93 abs_alt: 87.93] [yaw: 26.13] [pitch: -4.53] [roll: -0.65] [gimbal_yaw: 26.13] [gimbal_pitch: -51.00] [gimbal_roll: 0.00]
+
+55
+00:00:05,400 --> 00:00:05,500
+FrameCnt: 81, DiffTime: 100ms 2026-12-01T09:30:05.400000Z
+[latitude: 13.0070041] [longitude: 80.2570946] [rel_alt: 83.82 abs_alt: 87.82] [yaw: 26.08] [pitch: -4.54] [roll: -0.72] [gimbal_yaw: 26.08] [gimbal_pitch: -51.00] [gimbal_roll: 0.00]
+
+56
+00:00:05,500 --> 00:00:05,600
+FrameCnt: 82, DiffTime: 100ms 2026-12-01T09:30:05.500000Z
+[latitude: 13.0070079] [longitude: 80.2570963] [rel_alt: 83.72 abs_alt: 87.72] [yaw: 26.02] [pitch: -4.55] [roll: -0.78] [gimbal_yaw: 26.02] [gimbal_pitch: -51.00] [gimbal_roll: 0.00]
+
+57
+00:00:05,600 --> 00:00:05,700
+FrameCnt: 84, DiffTime: 100ms 2026-12-01T09:30:05.600000Z
+[latitude: 13.0070116] [longitude: 80.2570981] [rel_alt: 83.61 abs_alt: 87.61] [yaw: 25.96] [pitch: -4.57] [roll: -0.84] [gimbal_yaw: 25.96] [gimbal_pitch: -51.01] [gimbal_roll: 0.00]
+
+58
+00:00:05,700 --> 00:00:05,800
+FrameCnt: 86, DiffTime: 100ms 2026-12-01T09:30:05.700000Z
+[latitude: 13.0070154] [longitude: 80.2570998] [rel_alt: 83.51 abs_alt: 87.51] [yaw: 25.90] [pitch: -4.57] [roll: -0.90] [gimbal_yaw: 25.90] [gimbal_pitch: -51.01] [gimbal_roll: 0.00]
+
+59
+00:00:05,800 --> 00:00:05,900
+FrameCnt: 87, DiffTime: 100ms 2026-12-01T09:30:05.800000Z
+[latitude: 13.0070192] [longitude: 80.2571016] [rel_alt: 83.40 abs_alt: 87.40] [yaw: 25.83] [pitch: -4.58] [roll: -0.95] [gimbal_yaw: 25.83] [gimbal_pitch: -51.01] [gimbal_roll: 0.00]
+
+60
+00:00:05,900 --> 00:00:06,000
+FrameCnt: 88, DiffTime: 100ms 2026-12-01T09:30:05.900000Z
+[latitude: 13.0070230] [longitude: 80.2571034] [rel_alt: 83.30 abs_alt: 87.30] [yaw: 25.76] [pitch: -4.59] [roll: -1.00] [gimbal_yaw: 25.76] [gimbal_pitch: -51.02] [gimbal_roll: 0.00]
+
+61
+00:00:06,000 --> 00:00:06,100
+FrameCnt: 90, DiffTime: 100ms 2026-12-01T09:30:06Z
+[latitude: 13.0070268] [longitude: 80.2571051] [rel_alt: 83.20 abs_alt: 87.20] [yaw: 25.69] [pitch: -4.59] [roll: -1.05] [gimbal_yaw: 25.69] [gimbal_pitch: -51.03] [gimbal_roll: 0.00]
+
+62
+00:00:06,100 --> 00:00:06,200
+FrameCnt: 92, DiffTime: 100ms 2026-12-01T09:30:06.100000Z
+[latitude: 13.0070305] [longitude: 80.2571069] [rel_alt: 83.11 abs_alt: 87.11] [yaw: 25.61] [pitch: -4.60] [roll: -1.08] [gimbal_yaw: 25.61] [gimbal_pitch: -51.03] [gimbal_roll: 0.00]
+
+63
+00:00:06,200 --> 00:00:06,300
+FrameCnt: 93, DiffTime: 100ms 2026-12-01T09:30:06.200000Z
+[latitude: 13.0070343] [longitude: 80.2571086] [rel_alt: 83.02 abs_alt: 87.02] [yaw: 25.54] [pitch: -4.60] [roll: -1.12] [gimbal_yaw: 25.54] [gimbal_pitch: -51.04] [gimbal_roll: 0.00]
+
+64
+00:00:06,300 --> 00:00:06,400
+FrameCnt: 95, DiffTime: 100ms 2026-12-01T09:30:06.300000Z
+[latitude: 13.0070381] [longitude: 80.2571104] [rel_alt: 82.93 abs_alt: 86.93] [yaw: 25.46] [pitch: -4.60] [roll: -1.15] [gimbal_yaw: 25.46] [gimbal_pitch: -51.05] [gimbal_roll: 0.00]
+
+65
+00:00:06,400 --> 00:00:06,500
+FrameCnt: 96, DiffTime: 100ms 2026-12-01T09:30:06.400000Z
+[latitude: 13.0070419] [longitude: 80.2571121] [rel_alt: 82.84 abs_alt: 86.84] [yaw: 25.37] [pitch: -4.60] [roll: -1.17] [gimbal_yaw: 25.37] [gimbal_pitch: -51.06] [gimbal_roll: 0.00]
+
+66
+00:00:06,500 --> 00:00:06,600
+FrameCnt: 98, DiffTime: 100ms 2026-12-01T09:30:06.500000Z
+[latitude: 13.0070457] [longitude: 80.2571139] [rel_alt: 82.76 abs_alt: 86.76] [yaw: 25.29] [pitch: -4.60] [roll: -1.18] [gimbal_yaw: 25.29] [gimbal_pitch: -51.07] [gimbal_roll: 0.00]
+
+67
+00:00:06,600 --> 00:00:06,700
+FrameCnt: 99, DiffTime: 100ms 2026-12-01T09:30:06.600000Z
+[latitude: 13.0070494] [longitude: 80.2571156] [rel_alt: 82.69 abs_alt: 86.69] [yaw: 25.20] [pitch: -4.59] [roll: -1.19] [gimbal_yaw: 25.20] [gimbal_pitch: -51.08] [gimbal_roll: 0.00]
+
+68
+00:00:06,700 --> 00:00:06,800
+FrameCnt: 100, DiffTime: 100ms 2026-12-01T09:30:06.700000Z
+[latitude: 13.0070532] [longitude: 80.2571174] [rel_alt: 82.61 abs_alt: 86.61] [yaw: 25.11] [pitch: -4.59] [roll: -1.20] [gimbal_yaw: 25.11] [gimbal_pitch: -51.09] [gimbal_roll: 0.00]
+
+69
+00:00:06,800 --> 00:00:06,900
+FrameCnt: 102, DiffTime: 100ms 2026-12-01T09:30:06.800000Z
+[latitude: 13.0070570] [longitude: 80.2571191] [rel_alt: 82.55 abs_alt: 86.55] [yaw: 25.02] [pitch: -4.58] [roll: -1.20] [gimbal_yaw: 25.02] [gimbal_pitch: -51.11] [gimbal_roll: 0.00]
+
+70
+00:00:06,900 --> 00:00:07,000
+FrameCnt: 104, DiffTime: 100ms 2026-12-01T09:30:06.900000Z
+[latitude: 13.0070608] [longitude: 80.2571209] [rel_alt: 82.49 abs_alt: 86.49] [yaw: 24.93] [pitch: -4.57] [roll: -1.19] [gimbal_yaw: 24.93] [gimbal_pitch: -51.12] [gimbal_roll: 0.00]
+
+71
+00:00:07,000 --> 00:00:07,100
+FrameCnt: 105, DiffTime: 100ms 2026-12-01T09:30:07Z
+[latitude: 13.0070646] [longitude: 80.2571226] [rel_alt: 82.43 abs_alt: 86.43] [yaw: 24.84] [pitch: -4.56] [roll: -1.18] [gimbal_yaw: 24.84] [gimbal_pitch: -51.14] [gimbal_roll: 0.00]
+
+72
+00:00:07,100 --> 00:00:07,200
+FrameCnt: 107, DiffTime: 100ms 2026-12-01T09:30:07.100000Z
+[latitude: 13.0070683] [longitude: 80.2571244] [rel_alt: 82.38 abs_alt: 86.38] [yaw: 24.74] [pitch: -4.55] [roll: -1.16] [gimbal_yaw: 24.74] [gimbal_pitch: -51.15] [gimbal_roll: 0.00]
+
+73
+00:00:07,200 --> 00:00:07,300
+FrameCnt: 108, DiffTime: 100ms 2026-12-01T09:30:07.200000Z
+[latitude: 13.0070721] [longitude: 80.2571261] [rel_alt: 82.34 abs_alt: 86.34] [yaw: 24.65] [pitch: -4.54] [roll: -1.14] [gimbal_yaw: 24.65] [gimbal_pitch: -51.17] [gimbal_roll: 0.00]
+
+74
+00:00:07,300 --> 00:00:07,400
+FrameCnt: 110, DiffTime: 100ms 2026-12-01T09:30:07.300000Z
+[latitude: 13.0070759] [longitude: 80.2571279] [rel_alt: 82.30 abs_alt: 86.30] [yaw: 24.55] [pitch: -4.52] [roll: -1.11] [gimbal_yaw: 24.55] [gimbal_pitch: -51.19] [gimbal_roll: 0.00]
+
+75
+00:00:07,400 --> 00:00:07,500
+FrameCnt: 111, DiffTime: 100ms 2026-12-01T09:30:07.400000Z
+[latitude: 13.0070797] [longitude: 80.2571296] [rel_alt: 82.27 abs_alt: 86.27] [yaw: 24.45] [pitch: -4.51] [roll: -1.07] [gimbal_yaw: 24.45] [gimbal_pitch: -51.20] [gimbal_roll: 0.00]
+
+76
+00:00:07,500 --> 00:00:07,600
+FrameCnt: 112, DiffTime: 100ms 2026-12-01T09:30:07.500000Z
+[latitude: 13.0070834] [longitude: 80.2571314] [rel_alt: 82.24 abs_alt: 86.24] [yaw: 24.35] [pitch: -4.49] [roll: -1.03] [gimbal_yaw: 24.35] [gimbal_pitch: -51.22] [gimbal_roll: 0.00]
+
+77
+00:00:07,600 --> 00:00:07,700
+FrameCnt: 114, DiffTime: 100ms 2026-12-01T09:30:07.600000Z
+[latitude: 13.0070872] [longitude: 80.2571331] [rel_alt: 82.22 abs_alt: 86.22] [yaw: 24.25] [pitch: -4.47] [roll: -0.99] [gimbal_yaw: 24.25] [gimbal_pitch: -51.24] [gimbal_roll: 0.00]
+
+78
+00:00:07,700 --> 00:00:07,800
+FrameCnt: 116, DiffTime: 100ms 2026-12-01T09:30:07.700000Z
+[latitude: 13.0070910] [longitude: 80.2571349] [rel_alt: 82.21 abs_alt: 86.21] [yaw: 24.15] [pitch: -4.46] [roll: -0.93] [gimbal_yaw: 24.15] [gimbal_pitch: -51.26] [gimbal_roll: 0.00]
+
+79
+00:00:07,800 --> 00:00:07,900
+FrameCnt: 117, DiffTime: 100ms 2026-12-01T09:30:07.800000Z
+[latitude: 13.0070948] [longitude: 80.2571366] [rel_alt: 82.20 abs_alt: 86.20] [yaw: 24.05] [pitch: -4.44] [roll: -0.88] [gimbal_yaw: 24.05] [gimbal_pitch: -51.28] [gimbal_roll: 0.00]
+
+80
+00:00:07,900 --> 00:00:08,000
+FrameCnt: 118, DiffTime: 100ms 2026-12-01T09:30:07.900000Z
+[latitude: 13.0070986] [longitude: 80.2571384] [rel_alt: 82.20 abs_alt: 86.20] [yaw: 23.95] [pitch: -4.41] [roll: -0.82] [gimbal_yaw: 23.95] [gimbal_pitch: -51.30] [gimbal_roll: 0.00]
+
+81
+00:00:08,000 --> 00:00:08,100
+FrameCnt: 120, DiffTime: 100ms 2026-12-01T09:30:08Z
+[latitude: 13.0071023] [longitude: 80.2571401] [rel_alt: 82.21 abs_alt: 86.21] [yaw: 23.85] [pitch: -4.39] [roll: -0.76] [gimbal_yaw: 23.85] [gimbal_pitch: -51.32] [gimbal_roll: 0.00]
+
+82
+00:00:08,100 --> 00:00:08,200
+FrameCnt: 122, DiffTime: 100ms 2026-12-01T09:30:08.100000Z
+[latitude: 13.0071061] [longitude: 80.2571419] [rel_alt: 82.22 abs_alt: 86.22] [yaw: 23.75] [pitch: -4.37] [roll: -0.69] [gimbal_yaw: 23.75] [gimbal_pitch: -51.35] [gimbal_roll: 0.00]
+
+83
+00:00:08,200 --> 00:00:08,300
+FrameCnt: 123, DiffTime: 100ms 2026-12-01T09:30:08.200000Z
+[latitude: 13.0071099] [longitude: 80.2571436] [rel_alt: 82.24 abs_alt: 86.24] [yaw: 23.66] [pitch: -4.34] [roll: -0.62] [gimbal_yaw: 23.66] [gimbal_pitch: -51.37] [gimbal_roll: 0.00]
+
+84
+00:00:08,300 --> 00:00:08,400
+FrameCnt: 125, DiffTime: 100ms 2026-12-01T09:30:08.300000Z
+[latitude: 13.0071137] [longitude: 80.2571454] [rel_alt: 82.26 abs_alt: 86.26] [yaw: 23.56] [pitch: -4.32] [roll: -0.55] [gimbal_yaw: 23.56] [gimbal_pitch: -51.39] [gimbal_roll: 0.00]
+
+85
+00:00:08,400 --> 00:00:08,500
+FrameCnt: 126, DiffTime: 100ms 2026-12-01T09:30:08.400000Z
+[latitude: 13.0071175] [longitude: 80.2571471] [rel_alt: 82.30 abs_alt: 86.30] [yaw: 23.46] [pitch: -4.29] [roll: -0.47] [gimbal_yaw: 23.46] [gimbal_pitch: -51.42] [gimbal_roll: 0.00]
+
+86
+00:00:08,500 --> 00:00:08,600
+FrameCnt: 128, DiffTime: 100ms 2026-12-01T09:30:08.500000Z
+[latitude: 13.0071212] [longitude: 80.2571489] [rel_alt: 82.33 abs_alt: 86.33] [yaw: 23.36] [pitch: -4.27] [roll: -0.39] [gimbal_yaw: 23.36] [gimbal_pitch: -51.44] [gimbal_roll: 0.00]
+
+87
+00:00:08,600 --> 00:00:08,700
+FrameCnt: 129, DiffTime: 100ms 2026-12-01T09:30:08.600000Z
+[latitude: 13.0071250] [longitude: 80.2571506] [rel_alt: 82.38 abs_alt: 86.38] [yaw: 23.27] [pitch: -4.24] [roll: -0.31] [gimbal_yaw: 23.27] [gimbal_pitch: -51.47] [gimbal_roll: 0.00]
+
+88
+00:00:08,700 --> 00:00:08,800
+FrameCnt: 131, DiffTime: 100ms 2026-12-01T09:30:08.700000Z
+[latitude: 13.0071288] [longitude: 80.2571524] [rel_alt: 82.43 abs_alt: 86.43] [yaw: 23.17] [pitch: -4.21] [roll: -0.23] [gimbal_yaw: 23.17] [gimbal_pitch: -51.49] [gimbal_roll: 0.00]
+
+89
+00:00:08,800 --> 00:00:08,900
+FrameCnt: 132, DiffTime: 100ms 2026-12-01T09:30:08.800000Z
+[latitude: 13.0071326] [longitude: 80.2571542] [rel_alt: 82.48 abs_alt: 86.48] [yaw: 23.08] [pitch: -4.18] [roll: -0.15] [gimbal_yaw: 23.08] [gimbal_pitch: -51.52] [gimbal_roll: 0.00]
+
+90
+00:00:08,900 --> 00:00:09,000
+FrameCnt: 134, DiffTime: 100ms 2026-12-01T09:30:08.900000Z
+[latitude: 13.0071364] [longitude: 80.2571559] [rel_alt: 82.54 abs_alt: 86.54] [yaw: 22.98] [pitch: -4.16] [roll: -0.06] [gimbal_yaw: 22.98] [gimbal_pitch: -51.55] [gimbal_roll: 0.00]
+
+91
+00:00:09,000 --> 00:00:09,100
+FrameCnt: 135, DiffTime: 100ms 2026-12-01T09:30:09Z
+[latitude: 13.0071401] [longitude: 80.2571577] [rel_alt: 82.61 abs_alt: 86.61] [yaw: 22.89] [pitch: -4.13] [roll: 0.02] [gimbal_yaw: 22.89] [gimbal_pitch: -51.57] [gimbal_roll: 0.00]
+
+92
+00:00:09,100 --> 00:00:09,200
+FrameCnt: 136, DiffTime: 100ms 2026-12-01T09:30:09.100000Z
+[latitude: 13.0071439] [longitude: 80.2571594] [rel_alt: 82.68 abs_alt: 86.68] [yaw: 22.80] [pitch: -4.10] [roll: 0.10] [gimbal_yaw: 22.80] [gimbal_pitch: -51.60] [gimbal_roll: 0.00]
+
+93
+00:00:09,200 --> 00:00:09,300
+FrameCnt: 138, DiffTime: 100ms 2026-12-01T09:30:09.200000Z
+[latitude: 13.0071477] [longitude: 80.2571612] [rel_alt: 82.76 abs_alt: 86.76] [yaw: 22.72] [pitch: -4.07] [roll: 0.19] [gimbal_yaw: 22.72] [gimbal_pitch: -51.63] [gimbal_roll: 0.00]
+
+94
+00:00:09,300 --> 00:00:09,400
+FrameCnt: 140, DiffTime: 100ms 2026-12-01T09:30:09.300000Z
+[latitude: 13.0071515] [longitude: 80.2571629] [rel_alt: 82.84 abs_alt: 86.84] [yaw: 22.63] [pitch: -4.04] [roll: 0.27] [gimbal_yaw: 22.63] [gimbal_pitch: -51.66] [gimbal_roll: 0.00]
+
+95
+00:00:09,400 --> 00:00:09,500
+FrameCnt: 141, DiffTime: 100ms 2026-12-01T09:30:09.400000Z
+[latitude: 13.0071553] [longitude: 80.2571647] [rel_alt: 82.92 abs_alt: 86.92] [yaw: 22.55] [pitch: -4.01] [roll: 0.35] [gimbal_yaw: 22.55] [gimbal_pitch: -51.68] [gimbal_roll: 0.00]
+
+96
+00:00:09,500 --> 00:00:09,600
+FrameCnt: 142, DiffTime: 100ms 2026-12-01T09:30:09.500000Z
+[latitude: 13.0071590] [longitude: 80.2571664] [rel_alt: 83.01 abs_alt: 87.01] [yaw: 22.47] [pitch: -3.98] [roll: 0.43] [gimbal_yaw: 22.47] [gimbal_pitch: -51.71] [gimbal_roll: 0.00]
+
+97
+00:00:09,600 --> 00:00:09,700
+FrameCnt: 144, DiffTime: 100ms 2026-12-01T09:30:09.600000Z
+[latitude: 13.0071628] [longitude: 80.2571682] [rel_alt: 83.10 abs_alt: 87.10] [yaw: 22.39] [pitch: -3.95] [roll: 0.51] [gimbal_yaw: 22.39] [gimbal_pitch: -51.74] [gimbal_roll: 0.00]
+
+98
+00:00:09,700 --> 00:00:09,800
+FrameCnt: 146, DiffTime: 100ms 2026-12-01T09:30:09.700000Z
+[latitude: 13.0071666] [longitude: 80.2571699] [rel_alt: 83.20 abs_alt: 87.20] [yaw: 22.32] [pitch: -3.92] [roll: 0.58] [gimbal_yaw: 22.32] [gimbal_pitch: -51.77] [gimbal_roll: 0.00]
+
+99
+00:00:09,800 --> 00:00:09,900
+FrameCnt: 147, DiffTime: 100ms 2026-12-01T09:30:09.800000Z
+[latitude: 13.0071704] [longitude: 80.2571717] [rel_alt: 83.29 abs_alt: 87.29] [yaw: 22.24] [pitch: -3.89] [roll: 0.65] [gimbal_yaw: 22.24] [gimbal_pitch: -51.80] [gimbal_roll: 0.00]
+
+100
+00:00:09,900 --> 00:00:10,000
+FrameCnt: 148, DiffTime: 100ms 2026-12-01T09:30:09.900000Z
+[latitude: 13.0071741] [longitude: 80.2571734] [rel_alt: 83.39 abs_alt: 87.39] [yaw: 22.17] [pitch: -3.86] [roll: 0.72] [gimbal_yaw: 22.17] [gimbal_pitch: -51.83] [gimbal_roll: 0.00]
+
+101
+00:00:10,000 --> 00:00:10,100
+FrameCnt: 150, DiffTime: 100ms 2026-12-01T09:30:10Z
+[latitude: 13.0071779] [longitude: 80.2571752] [rel_alt: 83.50 abs_alt: 87.50] [yaw: 22.11] [pitch: -3.83] [roll: 0.79] [gimbal_yaw: 22.11] [gimbal_pitch: -51.86] [gimbal_roll: 0.00]
